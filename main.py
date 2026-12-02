@@ -1249,3 +1249,5 @@ def callback():
                 reply_token,
                 answer
             )
+            
+    return "OK"
